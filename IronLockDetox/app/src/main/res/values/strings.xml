@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IronLock Detox</string>
+    <string name="accessibility_service_label">IronLock Guard</string>
+    <string name="accessibility_service_description">Secondary guard that blocks tampering with system settings or launching non-suspended blocked apps during an active lock timer.</string>
+</resources>
